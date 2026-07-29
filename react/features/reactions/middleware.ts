@@ -222,7 +222,7 @@ MiddlewareRegistry.register((store: IStore) => (next: Function) => (action: AnyA
 });
 
 /**
- * Notifies this instance about a "Mute Reaction Sounds" command received by the Jitsi
+ * Notifies this instance about a "Mute Reaction Sounds" command received by the Exentriq
  * conference.
  *
  * @param {Object} attributes - The attributes carried by the command.

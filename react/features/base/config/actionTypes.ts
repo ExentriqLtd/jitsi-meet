@@ -1,5 +1,5 @@
 /**
- * The redux action which signals that a configuration (commonly known in Jitsi
+ * The redux action which signals that a configuration (commonly known in Exentriq
  * Meet as config.js) will be loaded for a specific locationURL.
  *
  * {
@@ -11,7 +11,7 @@
 export const CONFIG_WILL_LOAD = 'CONFIG_WILL_LOAD';
 
 /**
- * The redux action which signals that a configuration (commonly known in Jitsi
+ * The redux action which signals that a configuration (commonly known in Exentriq
  * Meet as config.js) could not be loaded due to a specific error.
  *
  * {

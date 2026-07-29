@@ -6,7 +6,7 @@ export const ADD_PEOPLE_ENABLED = 'add-people.enabled';
 
 /**
  * Flag indicating if the SDK should not require the audio focus.
- * Used by apps that do not use Jitsi audio.
+ * Used by apps that do not use Exentriq audio.
  * Default: disabled (false).
  */
 export const AUDIO_FOCUS_DISABLED = 'audio-focus.disabled';

@@ -33,7 +33,7 @@ import { endpointMessageReceived } from '../subtitles/actions.any';
 import { showToolbox } from '../toolbox/actions';
 
 
-import { ADD_MESSAGE, CLOSE_CHAT, OPEN_CHAT, SEND_MESSAGE, SET_IS_POLL_TAB_FOCUSED } from './actionTypes';
+import { ADD_MESSAGE, CLOSE_CHAT, OPEN_CHAT, SEND_MESSAGE, SET_IS_POLL_TAB_FOCUSED, OPEN_EX_CHAT } from './actionTypes';
 import { addMessage, clearMessages, closeChat } from './actions.any';
 import { ChatPrivacyDialog } from './components';
 import {
@@ -66,6 +66,13 @@ MiddlewareRegistry.register(store => next => action => {
     let isOpen, unreadCount;
 
     switch (action.type) {
+    case OPEN_EX_CHAT:
+        unreadCount = 0;
+        if (typeof APP !== 'undefined') {
+            APP.API.notifyExOpenChat();
+        }
+        break;
+
     case ADD_MESSAGE:
         unreadCount = getUnreadCount(getState());
         if (action.isReaction) {

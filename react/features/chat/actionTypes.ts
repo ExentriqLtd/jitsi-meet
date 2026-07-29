@@ -111,3 +111,12 @@ export const SET_IS_POLL_TAB_FOCUSED = 'SET_IS_POLL_TAB_FOCUSED';
   * }
   */
  export const REMOVE_LOBBY_CHAT_PARTICIPANT = 'REMOVE_LOBBY_CHAT_PARTICIPANT';
+
+ /**
+ * The type of the action which signals to display the chat panel.
+ *
+ * {
+ *     type: OPEN_EX_CHAT
+ * }
+ */
+export const OPEN_EX_CHAT = 'OPEN_EX_CHAT';

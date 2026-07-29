@@ -23,6 +23,7 @@ export const InviteButton = () => {
     ));
 
     const onInvite = useCallback(() => {
+        console.log('0..onInvite', notifyMode);
         if (notifyMode) {
             APP.API.notifyToolbarButtonClicked(
                 INVITE_BUTTON_KEY, notifyMode === NOTIFY_CLICK_MODE.PREVENT_AND_NOTIFY

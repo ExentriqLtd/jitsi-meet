@@ -2086,6 +2086,7 @@ export default {
                 .then(([ stream ]) => {
                     // if audio was muted before changing the device, mute
                     // with the new device
+                    logger.info(`Switching audio input device to STREAM ${stream}`);
                     if (audioWasMuted) {
                         return stream.mute()
                             .then(() => stream);
@@ -2095,6 +2096,7 @@ export default {
                 })
                 .then(async stream => {
                     await this._maybeApplyAudioMixerEffect(stream);
+                    logger.info(`Switching audio input device to useAudioStream ${stream}`);
 
                     return this.useAudioStream(stream);
                 })
@@ -2108,6 +2110,7 @@ export default {
                         localAudio._realDeviceId = localAudio.deviceId = 'default';
                     }
                     logger.info(`switched local audio input device to: ${selectedDeviceId}`);
+                    logger.info(`Switching audio input device to _updateAudioDeviceId`);
                     this._updateAudioDeviceId();
                 })
                 .catch(err => {

@@ -12,7 +12,7 @@ TODO:
 # Low-latency conference streaming to very large audiences
 
 To have a low-latency conference with a very large audience, the media and
-signaling load must be spread  beyond what can be handled by a typical Jitsi
+signaling load must be spread  beyond what can be handled by a typical Exentriq
 installation. A call with 10k participants requires around 50 bridges on decent
 vms (8+ cores). The main participants of a conference with a very large
 audience will share a main prosody, like with normal conferences, and

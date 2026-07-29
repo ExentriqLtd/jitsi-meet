@@ -47,7 +47,7 @@ interface IAppProps {
 }
 
 /**
- * Main React Native SDK component that displays a Jitsi Meet conference and gets all required params as props
+ * Main React Native SDK component that displays a Exentriq Meet conference and gets all required params as props
  */
 export const JitsiMeeting = forwardRef((props: IAppProps, ref) => {
     const [ appProps, setAppProps ] = useState({});

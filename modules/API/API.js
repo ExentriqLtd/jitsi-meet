@@ -1017,7 +1017,7 @@ function shouldBeEnabled() {
         typeof API_ID === 'number'
 
             // XXX Enable the API when a JSON Web Token (JWT) is specified in
-            // the location/URL because then it is very likely that the Jitsi
+            // the location/URL because then it is very likely that the Exentriq
             // Meet (Web) app is being used by an external/wrapping (Web) app
             // and, consequently, the latter will need to communicate with the
             // former. (The described logic is merely a heuristic though.)
@@ -1079,15 +1079,15 @@ function sanitizeMouseEvent(event) {
 
 /**
  * Implements API class that communicates with external API class and provides
- * interface to access Jitsi Meet features by external applications that embed
- * Jitsi Meet.
+ * interface to access Exentriq Meet features by external applications that embed
+ * Exentriq Meet.
  */
 class API {
     _enabled;
 
     /**
      * Initializes the API. Setups message event listeners that will receive
-     * information from external applications that embed Jitsi Meet. It also
+     * information from external applications that embed Exentriq Meet. It also
      * sends a message to the external application that API is initialized.
      *
      * @param {Object} options - Optional parameters.
@@ -1458,7 +1458,7 @@ class API {
      *
      * @param {string} id - User id.
      * @param {string} displayname - User nickname.
-     * @param {string} formattedDisplayName - The display name shown in Jitsi
+     * @param {string} formattedDisplayName - The display name shown in Exentriq
      * meet's UI for the user.
      * @returns {void}
      */
@@ -2133,6 +2133,25 @@ class API {
             name: 'compute-pressure-changed',
             records
         });
+    }
+
+    /**
+     * Notify external application (if API is enabled) that the open exentriq chat.
+     *
+     * @returns {void}
+     */
+    notifyExOpenChat() {
+        console.log('0..send EVENT, EX_OPEN_CHAT');
+        this._sendEvent({ name: 'ex-open-chat' });
+    }
+
+    /**
+     * Notify external application (if API is enabled) that the invite exentriq user.
+     *
+     * @returns {void}
+     */
+    notifyExInviteUser() {
+        this._sendEvent({ name: 'ex-invite-user' });
     }
 
     /**

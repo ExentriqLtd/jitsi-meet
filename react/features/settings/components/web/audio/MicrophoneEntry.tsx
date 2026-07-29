@@ -174,6 +174,7 @@ const MicrophoneEntry = ({
     };
 
     useEffect(() => {
+        console.log('0..AUDIO:::ENTRY');
         startListening();
 
         return () => {

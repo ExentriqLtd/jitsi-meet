@@ -2,7 +2,7 @@
 import VideoLayout from '../../../modules/UI/videolayout/VideoLayout';
 import { IStore } from '../app/types';
 
-import { OPEN_CHAT } from './actionTypes';
+import { OPEN_CHAT, OPEN_EX_CHAT } from './actionTypes';
 import { closeChat } from './actions.any';
 
 export * from './actions.any';
@@ -18,10 +18,17 @@ export * from './actions.any';
  * }}
  */
 export function openChat(participant?: Object, _disablePolls?: boolean) {
+    let type = OPEN_EX_CHAT;
+    if (window.parent && window.parent !== window) {
+        console.log("0...Parent window esiste");
+    } else {
+        type = OPEN_EX_CHAT;
+        console.log("0..Non siamo in un iframe o siamo nella finestra principale");
+    }
     return function(dispatch: IStore['dispatch']) {
         dispatch({
             participant,
-            type: OPEN_CHAT
+            type,
         });
     };
 }

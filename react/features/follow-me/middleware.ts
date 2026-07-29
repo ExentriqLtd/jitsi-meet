@@ -75,7 +75,7 @@ MiddlewareRegistry.register(store => next => action => {
 });
 
 /**
- * Notifies this instance about a "Follow Me" command received by the Jitsi
+ * Notifies this instance about a "Follow Me" command received by the Exentriq
  * conference.
  *
  * @param {Object} attributes - The attributes carried by the command.

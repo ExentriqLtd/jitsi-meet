@@ -240,7 +240,7 @@ export function setAudioInputDevice(deviceId: string) {
 export function setAudioInputDeviceAndUpdateSettings(deviceId: string) {
     return function(dispatch: IStore['dispatch'], getState: IStore['getState']) {
         const deviceLabel = getDeviceLabelById(getState(), deviceId, 'audioInput');
-
+        console.log('0..DEVICE STATE:::', deviceId, getState());
         dispatch(setAudioInputDevice(deviceId));
         dispatch(updateSettings({
             userSelectedMicDeviceId: deviceId,

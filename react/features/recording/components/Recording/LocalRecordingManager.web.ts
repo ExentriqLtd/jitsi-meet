@@ -120,7 +120,7 @@ const LocalRecordingManager: ILocalRecordingManager = {
     },
 
     /**
-     * Returns a filename based ono the Jitsi room name in the URL and timestamp.
+     * Returns a filename based ono the Exentriq room name in the URL and timestamp.
      *
      * @returns {string}
      * */

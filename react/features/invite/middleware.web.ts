@@ -17,7 +17,16 @@ import './middleware.any';
 MiddlewareRegistry.register(store => next => action => {
     switch (action.type) {
     case BEGIN_ADD_PEOPLE:
-        return _beginAddPeople(store, next, action);
+        if (window.parent && window.parent !== window) {
+            console.log("0...Parent window esiste");
+            if (typeof APP !== 'undefined') {
+                APP.API.notifyExInviteUser();
+            }
+        } else {
+            console.log("0..Non siamo in un iframe o siamo nella finestra principale");
+            return _beginAddPeople(store, next, action);
+        }
+        break;
     case HIDE_ADD_PEOPLE_DIALOG:
         return _hideAddPeopleDialog(store, next, action);
     }

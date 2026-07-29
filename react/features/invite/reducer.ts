@@ -18,7 +18,7 @@ const DEFAULT_STATE = {
      * @type {boolean|undefined}
      */
     calleeInfoVisible: false,
-    numbersEnabled: true,
+    numbersEnabled: false,
     numbersFetched: false,
     pendingInviteRequests: []
 };

@@ -170,14 +170,14 @@ function AddPeopleDialog({
                     _liveStreamViewURL
                         && <LiveStreamSection liveStreamViewURL = { _liveStreamViewURL } />
                 }
-                {
+                {/* {
                     _phoneNumber
                         && _dialInVisible
                         && <DialInSection phoneNumber = { _phoneNumber } />
                 }
                 {
                     !_phoneNumber && _dialInVisible && _isDialInOverLimit && <DialInLimit />
-                }
+                } */}
             </div>
         </Dialog>
     );

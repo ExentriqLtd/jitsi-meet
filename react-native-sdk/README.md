@@ -1,4 +1,4 @@
-# <p align="center">Jitsi Meet React Native SDK</p>
+# <p align="center">Exentriq Meet React Native SDK</p>
 
 
 ## Installation

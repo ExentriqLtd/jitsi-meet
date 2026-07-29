@@ -23,6 +23,7 @@ class InviteButton extends AbstractButton<AbstractButtonProps> {
      * @returns {void}
      */
     _handleClick() {
+        console.log('0.._handleCLick')
         const { dispatch } = this.props;
 
         sendAnalytics(createToolbarEvent('invite'));

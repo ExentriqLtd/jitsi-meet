@@ -31,12 +31,12 @@ interface IProps extends WithTranslation {
     _logoUrl?: string;
 
     /**
-     * If the Jitsi watermark should be displayed or not.
+     * If the Exentriq watermark should be displayed or not.
      */
     _showJitsiWatermark: boolean;
 
     /**
-     * The default value for the Jitsi logo URL.
+     * The default value for the Exentriq logo URL.
      */
     defaultJitsiLogoURL?: string;
 
@@ -62,7 +62,7 @@ type State = {
     showBrandWatermark: boolean;
 
     /**
-     * Whether or not the show the "powered by Jitsi.org" link.
+     * Whether or not the show the "powered by Exentriq.org" link.
      */
     showPoweredBy: boolean;
 };
@@ -146,7 +146,7 @@ class Watermarks extends Component<IProps, State> {
     }
 
     /**
-     * Renders a Jitsi watermark if it is enabled.
+     * Renders a Exentriq watermark if it is enabled.
      *
      * @private
      * @returns {ReactElement|null}
